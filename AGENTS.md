@@ -20,9 +20,9 @@ Backend-as-a-service (BaaS) platform providing:
 ## Installation
 
 The following is a step-by-step guide to installing and using the InsForge TypeScript SDK for Web applications. If you are building other types of applications, please refer to:
-- [Swift SDK documentation](/sdks/swift/overview) for iOS, macOS, tvOS, and watchOS applications.
-- [Kotlin SDK documentation](/sdks/kotlin/overview) for Android applications.
-- [REST API documentation](/sdks/rest/overview) for direct HTTP API access.
+- [Swift SDK documentation](https://docs.insforge.dev/sdks/swift/overview) for iOS, macOS, tvOS, and watchOS applications.
+- [Kotlin SDK documentation](https://docs.insforge.dev/sdks/kotlin/overview) for Android applications.
+- [REST API documentation](https://docs.insforge.dev/sdks/rest/overview) for direct HTTP API access.
 
 ### 🚨 CRITICAL: Follow these steps in order
 
@@ -58,10 +58,10 @@ const client = createClient({
 
 InsForge provides official SDKs and REST APIs, use them to interact with InsForge services from your application code.
 
-- [TypeScript SDK](/sdks/typescript/overview) - JavaScript/TypeScript
-- [Swift SDK](/sdks/swift/overview) - iOS, macOS, tvOS, and watchOS
-- [Kotlin SDK](/sdks/kotlin/overview) - Android and Kotlin Multiplatform
-- [REST API](/sdks/rest/overview) - Direct HTTP API access
+- [TypeScript SDK](https://docs.insforge.dev/sdks/typescript/overview) - JavaScript/TypeScript
+- [Swift SDK](https://docs.insforge.dev/sdks/swift/overview) - iOS, macOS, tvOS, and watchOS
+- [Kotlin SDK](https://docs.insforge.dev/sdks/kotlin/overview) - Android and Kotlin Multiplatform
+- [REST API](https://docs.insforge.dev/sdks/rest/overview) - Direct HTTP API access
 
 Before writing or editing any InsForge integration code, you **MUST** call the `fetch-docs` or `fetch-sdk-docs` MCP tool to get the latest SDK documentation. This ensures you have accurate, up-to-date implementation patterns.
 
